@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.bin_cache/
+*.tmp.json
+*.unsorted.tmp.json
+scratch/
+out/
